@@ -1,0 +1,4 @@
+interface:
+  display_name: "汽配外贸视频剪辑与素材质检"
+  short_description: "先质检并提醒补拍，默认用 FFmpeg 剪辑 15–20 秒汽配短视频"
+  default_prompt: "使用 $auto-parts-video-studio 先检查我上传的汽车配件素材是否够拍15–20秒视频；不足时先列具体补拍建议并暂停；合格再根据当前风格库制作适合TikTok和Facebook公共主页的视频。"
