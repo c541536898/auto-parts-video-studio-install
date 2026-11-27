@@ -1,0 +1,11 @@
+{
+  "sources": [
+    {
+      "id": "src001",
+      "file": "example.mp4",
+      "source_url": "",
+      "creator": "",
+      "notes": "Optional source notes; not required for editing or rendering."
+    }
+  ]
+}

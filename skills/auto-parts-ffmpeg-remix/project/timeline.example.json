@@ -1,0 +1,11 @@
+{
+  "title": "Example — replace with verified passenger-car product clips",
+  "clips": [
+    {
+      "source_file": "example.mp4",
+      "source_in": 0,
+      "source_out": 18,
+      "caption": "Example product"
+    }
+  ]
+}
